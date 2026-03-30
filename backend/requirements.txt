@@ -1,0 +1,14 @@
+# FastAPI Core
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+databases
+
+# Data Processing & ML
+pandas
+scikit-learn
+joblib
+
+
